@@ -13,7 +13,7 @@ jobs:
           - os: windows-latest
             name: Windows
             artifact_path: build/KickBleed_artefacts/Release/VST3
-          - os: macos-latest
+          - os: macos-13
             name: macOS
             artifact_path: |
               build/KickBleed_artefacts/Release/VST3
