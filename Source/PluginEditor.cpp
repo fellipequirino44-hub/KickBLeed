@@ -382,7 +382,7 @@ void KickBleedAudioProcessorEditor::drawLogo (juce::Graphics& g, juce::Rectangle
     playTriangle.addTriangle (cx - triW * 0.35f, cy - triH * 0.5f,
                               cx - triW * 0.35f, cy + triH * 0.5f,
                               cx + triW * 0.65f, cy);
-    g.strokePath (playTriangle, juce::PathStrokeType (1.8f, juce::PathStrokeType::miterJoin, juce::PathStrokeType::rounded));
+    g.strokePath (playTriangle, juce::PathStrokeType (1.8f, juce::PathStrokeType::mitered, juce::PathStrokeType::rounded));
 }
 
 void KickBleedAudioProcessorEditor::drawVerticalMeter (juce::Graphics& g,
